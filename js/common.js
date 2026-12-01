@@ -483,6 +483,7 @@ window.apiCall = async function (action, data = null) {
                     }
                 }
                 const SLUG_ID_MAP = {
+                    '36': 'is-emochi-ai-nsfw',
                     '35': 'does-webware-ai-have-a-blog',
                     '34': 'blossomservicesinc-com-ai-first-product',
                     '33': 'ai-transformation-is-a-problem-of-governance',
@@ -565,6 +566,7 @@ window.apiCall = async function (action, data = null) {
                     }
                 }
                 const SLUG_ID_MAP = {
+                    '36': 'is-emochi-ai-nsfw',
                     '35': 'does-webware-ai-have-a-blog',
                     '34': 'blossomservicesinc-com-ai-first-product',
                     '33': 'ai-transformation-is-a-problem-of-governance',
